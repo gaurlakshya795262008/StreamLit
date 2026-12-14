@@ -1,0 +1,19 @@
+[project]
+name = "app-with-streamlit"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "gaurlakshya795262008", email = "gaurlakshya795@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "streamlit>=1.68.0",
+]
+
+[project.scripts]
+app-with-streamlit = "app_with_streamlit:main"
+
+[build-system]
+requires = ["uv_build>=0.12.22,<0.13.0"]
+build-backend = "uv_build"
