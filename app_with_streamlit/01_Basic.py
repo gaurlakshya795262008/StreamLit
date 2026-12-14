@@ -3,9 +3,10 @@ import streamlit as st
 st.title("Streamlit Practice")
 st.subheader("Working over AI applications")
 st.text("The Streamlit is used for making the frontend faster for any ai application.")
-st.write("Choose your favourite programming Language!")
+items = st.write("Choose your favourite programming Language!")
 
-items = st.selectbox("Pick you Favourite programming Language : ",["Python","Java","C","JavaScript","Nothing"])
+st.selectbox("Pick you Favourite programming Language : ",["Python","Java","C","JavaScript","Nothing"])
+
 
 
 st.write(f"You Chose {items}")
